@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+}
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 200px;
+     
+}
+.first-wrapper{
+    background-color: white;
+    width: 400px;
+    height: auto;
+    border-radius: 10px;
+    position: relative;   /* 👈 THIS FIXES IT */
+}
+
+.second-wrapper{
+    padding: 20px 20px;    
+}
+input {
+    width: 250px; /* Increased size so it's easier to see */
+    height: 40px;
+    background-color:white; /* Dark background so white border shows up */
+    color: rgb(15, 13, 13);
+    border: 2px solid white; 
+    border-radius: 8px; 
+    outline: none;
+    font-size: 14px; 
+}
+#fullname{
+    border: none;
+    border-bottom: 2px solid rgb(207, 200, 200);
+    margin-bottom: 10px;
+    width: 70%;
+}
+#phonenumber{
+    border: none;
+    border-bottom: 2px solid rgb(207, 200, 200);
+    margin-bottom: 10px;
+    width: 70%;
+}
+#emailid{
+    border: none;
+    border-bottom: 2px solid rgb(207, 200, 200);
+    margin-bottom: 10px;
+    width: 70%;
+}
+#yourmessage{
+    margin-top: 10px;
+    border: none;
+    border-bottom: 2px solid rgb(207, 200, 200);
+    margin-bottom: 10px;
+}
+.first-wrapper span{
+    position: absolute;
+    right: 17px;
+    font-size: 14px;
+    color:red;
+}
+.btn button{
+    width: 100px;
+    background-color: rgb(35, 32, 32);
+    color:white;
+    margin-top: 10px;
+    margin-top: 5%;
+    margin-left: 30%;
+}
+.btn button:hover{
+  background-color: rgb(56, 53, 53);
+  color: orange;
+}

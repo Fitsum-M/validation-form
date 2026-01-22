@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="validation.css">
+    <title>Validation Form</title>
+</head>
+<body>
+    <div class="container">
+        <div class="first-wrapper">
+            <div class="second-wrapper">
+                <div id="full-name">
+                    <label for="fullname">Full Name:</label>
+                    <input id="fullname" type="text" placeholder="Enter your Full Name:" onkeyup="validatename()">
+                    <span id="name-error"></span>
+                </div>
+                <div id="phone-number">
+                    <label for="phonenumber">Phone Number:</label>
+                    <input id="phonenumber" type="tel" placeholder="09-10-20-30-40" onkeyup="validatephonenumber()">
+                    <span id="phone-error"></span>
+                </div>
+                <div id="email-id">
+                    <label for="emailid">Email Id:</label>
+                    <input id="emailid" type="email" placeholder="example@gmail.com" onkeyup="validateemailid()">
+                     <span id="email-error"></span>
+                </div>
+                <div id="your-message">
+                    <label for="yourmessage">Your Message:</label>
+                    <textarea id="yourmessage" type="text" placeholder="Enter your Text Here:" rows="8px" cols="30" min="30" onkeyup="validatemessage()"></textarea>
+                     <span id="message-error"></span>
+                </div>
+                <div class="btn">
+                    <button onclick="validatesubmit()">submit</button>
+                    <span id="submit-error"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="validation.js"></script>
+</body>
+</html>
